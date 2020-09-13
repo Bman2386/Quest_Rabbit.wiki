@@ -1,0 +1,49 @@
+## `Users`
+| Column Name     | Data Type | Details                 |
+|-----------------|-----------|-------------------------|
+| ID              | Integer   | Primary Key             |
+| email           | string    | not null, index, unique |
+| Adventurer      | boolean   | not null                |
+| Password Digest | string    | not null                |
+| Session Token   | string    | not null, index, unique |
+| timestamps      | datetime  |                         |
+
+* Index on, `email, unique: true`
+* Index on, `session_token`, unique: true
+
+## `Quests`
+| Column Name | Data Type | Details         |
+|-------------|-----------|-----------------|
+| ID          | Integer   | Primary Key     |
+| Quest_name  | string    | not null, index |
+| Category_id | string    | not null        |
+| Details     | string    | not null        |
+| Creator_Id  | integer   | not null        |
+
+*Index on, `Quest_name`
+
+## Adventurer Details
+| Column Name   | Data Type | Details         |
+|---------------|-----------|-----------------|
+| ID            | Integer   | Primary Key     |
+| Adventurer_id | integer   | not null, index |
+| pitch         | integer   | not null        |
+| Category_id   | integer   | not null        |
+| Reviews_id    | integer   | not null        |
+
+*Index on, Adventurer_id
+
+## `Reviews`
+| Column Name   | Data Type | Details               |
+|---------------|-----------|-----------------------|
+| ID            | Integer   | Primary Key           |
+| Adventurer_id | integer   | not null, foreign key |
+| Reviewer_id   | integer   | not null, foreign key |
+| Body          | string    | not null              |
+
+## `Categories`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| ID             | integer   | Primary Key           |
+| Category_Name  | string    | not null, unique true |
+| Ex_Description | string    | not null              |
