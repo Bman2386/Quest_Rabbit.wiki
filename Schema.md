@@ -20,7 +20,7 @@
 | Details     | string    | not null              |
 | Creator_Id  | integer   | not null, foreign key |
 
-*Index on, `Quest_name`
+* Index on, `Quest_name`
 
 ## Adventurer Details
 | Column Name   | Data Type | Details               |
@@ -31,7 +31,7 @@
 | Category_id   | integer   | not null, foreign key |
 | Reviews_id    | integer   | not null, foreign key |
 
-*Index on, Adventurer_id
+* Index on, Adventurer_id
 
 ## `Reviews`
 | Column Name   | Data Type | Details               |
