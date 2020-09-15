@@ -8,7 +8,7 @@
 | Session Token   | string    | not null, index, unique |
 | timestamps      | datetime  |                         |
 
-* Index on, `email, unique: true`
+* Index on, `user_name, unique: true`
 * Index on, `session_token`, unique: true
 
 ## `Quests`
