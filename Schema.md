@@ -2,7 +2,7 @@
 | Column Name     | Data Type | Details                 |
 |-----------------|-----------|-------------------------|
 | ID              | Integer   | Primary Key             |
-| User            | string    | not null, index, unique |
+| User_name       | string    | not null, index, unique |
 | Adventurer      | boolean   | not null                |
 | Password Digest | string    | not null                |
 | Session Token   | string    | not null, index, unique |
