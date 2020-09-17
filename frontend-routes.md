@@ -16,7 +16,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/users/:userId`
   * `ProfileComponent`
     * `QuestIndex`
-       * `QuestIndexItem
+       * `QuestIndexItem`
 * `/quest/new`
     * `QuestForm`
 * `quest/:questId`
