@@ -10,5 +10,23 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * /
   * `Splash`
 * `/login`
-  * `sessionForm`
- 
+  * `SessionForm`
+* `/signup`
+  * `SessionForm
+* `/users/:userId
+  * `ProfileComponent`
+    *`QuestIndex`
+       *`QuestIndexItem
+*`/quest/new`
+    *`QuestForm`
+*`quest/:questId`
+     *`QuestShow`
+*`quest/:questId
+     *`CompleteQuestForm`
+*`/review/new`
+     *`ReviewForm`
+*`/review/`
+     *`ReviewIndex`
+*`/categories/`
+     *`ShowCategories`
+
