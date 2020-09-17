@@ -21,7 +21,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `QuestForm`
 * `quest/:questId`
      * `QuestShow`
-* `quest/:questId
+* `quest/:questId`
      * `CompleteQuestForm`
 * `/review/new`
      * `ReviewForm`
