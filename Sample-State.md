@@ -1,6 +1,6 @@
 ```
 {
-   Entities: {
+   entities: {
       quests: {
           1: {
              id: 1,
@@ -45,12 +45,12 @@
      loading: true/false,
      helpModal: {clicked: true/false}
    },
-   Errors: {
+   errors: {
      login: ["Incorrect Username password combination"],
      reviewForm: ["Review Form body can't be blank"],
      pitchForm: ["Pitch can't be blank"],
      questForm: ["Quest name can't be blank", "Quest details can't be blank"]
    },
-   Session: { CurrentUserId: 11 }
+   session: { CurrentUserId: 11 }
 }
 ```
