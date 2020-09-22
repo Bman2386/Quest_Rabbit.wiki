@@ -25,8 +25,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
      * `CompleteQuestForm`
 * `/review/new`
      * `ReviewForm`
-* `/review/`
-     * `ReviewIndex`
 * `/categories/`
      * `ShowCategories`
 
