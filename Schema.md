@@ -12,17 +12,20 @@
 * Index on, `session_token`, unique: true
 
 ## `Quests`
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| ID          | Integer   | Primary Key           |
-| Quest_name  | string    | not null, index       |
-| Category_id | string    | not null, foreign key |
-| Details     | string    | not null              |
-| Creator_Id  | integer   | not null, foreign key |
+| Column Name  | Data Type | Details               |
+|--------------|-----------|-----------------------|
+| ID           | Integer   | Primary Key           |
+| Quest_name   | string    | not null, index       |
+| Category_id  | string    | not null, foreign key |
+| Details      | string    | not null              |
+| Creator_Id   | integer   | not null, foreign key |
+| Start_time   | integer   | not null              |
+| Completed    | boolean   | not null              |
+| Adventurer_id| integer   |                       |
 
 * Index on, `Quest_name`
 
-## Adventurer Details
+## Adventurer Details (Bonus)
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
 | ID            | Integer   | Primary Key           |
@@ -40,6 +43,7 @@
 | Adventurer_id | integer   | not null, foreign key |
 | Reviewer_id   | integer   | not null, foreign key |
 | Body          | string    | not null              |
+| Quest_id      | integer   | not null              |
 
 ## `Categories`
 | Column Name    | Data Type | Details               |
