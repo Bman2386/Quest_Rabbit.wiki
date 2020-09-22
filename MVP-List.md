@@ -18,3 +18,5 @@ Quest Rabbit is a site that connects Adventurers with people that wish to hire t
 * Users can hire an adventurer to complete their quest
 ## 6. Read-Me (9/29/2020, 1 day)
 ** Create a production Read-me
+## 7. Bonus
+* Create Adventurer Details (for show Adventurers)
