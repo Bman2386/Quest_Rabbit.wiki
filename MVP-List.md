@@ -8,10 +8,10 @@ Quest Rabbit is a site that connects Adventurers with people that wish to hire t
 * Users can choose a Quest category
 * Users can brows available categories
 * Users can Create, Read, and Update their Quests
--Users must be logged in to do these actions
+- Users must be logged in to do these actions
 ## 4. Details (9/26/2020, 2 days)
-*Users provide details for their quest
-*Provided details get added to quest
+* Users provide details for their quest
+* Provided details get added to quest
 ## 5. Assign (9/28/2020, 2 days)
 * After quest creation, Users can view available adventurers
 * Users can hire an adventurer to complete their quest
